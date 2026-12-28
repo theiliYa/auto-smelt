@@ -9,6 +9,7 @@ A small [Paper](https://papermc.io/) plugin that makes ores drop their smelted r
 - Respects tool requirements (a bare hand will not give you ingots)
 - Silk Touch still drops the normal block
 - Bypass permission (`autosmelt.bypass`) for players who want normal drops
+- Short action bar message when an item is smelted (`notify-player`, on by default)
 - `/autosmelt reload` command to apply config changes without restarting
 - No dependencies beyond Paper
 
@@ -29,6 +30,7 @@ A small [Paper](https://papermc.io/) plugin that makes ores drop their smelted r
 ```yaml
 enabled: true
 bypass-permission: autosmelt.bypass
+notify-player: true
 
 smelt:
   IRON_ORE: IRON_INGOT
