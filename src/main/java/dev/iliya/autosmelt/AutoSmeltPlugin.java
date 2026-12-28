@@ -33,6 +33,10 @@ public final class AutoSmeltPlugin extends JavaPlugin implements Listener {
             return;
         }
 
+        if (getConfig().getStringList("disabled-worlds").contains(event.getBlock().getWorld().getName())) {
+            return;
+        }
+
         Player player = event.getPlayer();
         if (player.getGameMode() == GameMode.CREATIVE) {
             return;
