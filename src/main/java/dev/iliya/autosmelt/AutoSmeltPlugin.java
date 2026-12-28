@@ -59,13 +59,10 @@ public final class AutoSmeltPlugin extends JavaPlugin implements Listener {
 
         ItemStack tool = player.getInventory().getItemInMainHand();
 
-        // A tool that is not strong enough for the block (for example a bare hand on iron ore)
-        // should not give the smelted drop.
         if (!event.getBlock().isPreferredTool(tool)) {
             return;
         }
 
-        // Silk Touch should keep dropping the block itself.
         if (tool.containsEnchantment(Enchantment.SILK_TOUCH)) {
             return;
         }
