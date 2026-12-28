@@ -1,20 +1,6 @@
-# AutoSmelt configuration
-#
-# When a player mines one of the blocks below, it drops the result item instead.
-# Format:  BLOCK_NAME: RESULT_ITEM
-# Both names are standard Minecraft/Bukkit material names.
-# Remove lines (or set enabled to false) if you do not want a block to be converted.
-
 enabled: true
-
-# World names where AutoSmelt does nothing, for example: [world_nether]
 disabled-worlds: []
-
-# Players with this permission keep the normal drops.
-# Set to "" to disable the bypass permission.
 bypass-permission: autosmelt.bypass
-
-# Show a short action bar message above the hotbar when something is smelted.
 notify-player: true
 
 smelt:
