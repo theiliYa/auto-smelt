@@ -1,0 +1,22 @@
+# AutoSmelt configuration
+#
+# When a player mines one of the blocks below, it drops the result item instead.
+# Format:  BLOCK_NAME: RESULT_ITEM
+# Both names are standard Minecraft/Bukkit material names.
+# Remove lines (or set enabled to false) if you do not want a block to be converted.
+
+enabled: true
+
+# Players with this permission keep the normal drops.
+# Set to "" to disable the bypass permission.
+bypass-permission: autosmelt.bypass
+
+smelt:
+  IRON_ORE: IRON_INGOT
+  DEEPSLATE_IRON_ORE: IRON_INGOT
+  GOLD_ORE: GOLD_INGOT
+  DEEPSLATE_GOLD_ORE: GOLD_INGOT
+  NETHER_GOLD_ORE: GOLD_INGOT
+  COPPER_ORE: COPPER_INGOT
+  DEEPSLATE_COPPER_ORE: COPPER_INGOT
+  ANCIENT_DEBRIS: NETHERITE_SCRAP

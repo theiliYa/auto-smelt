@@ -1,0 +1,18 @@
+name: AutoSmelt
+version: 1.0.0
+main: dev.iliya.autosmelt.AutoSmeltPlugin
+api-version: '1.21'
+description: Mining ores drops their smelted result.
+author: iliYa
+commands:
+  autosmelt:
+    description: Reload the AutoSmelt configuration.
+    usage: /autosmelt reload
+    permission: autosmelt.admin
+permissions:
+  autosmelt.admin:
+    description: Allows reloading the AutoSmelt configuration.
+    default: op
+  autosmelt.bypass:
+    description: Players with this permission get normal drops instead of smelted ones.
+    default: false
