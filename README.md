@@ -10,6 +10,7 @@ A small [Paper](https://papermc.io/) plugin that makes ores drop their smelted r
 - Silk Touch still drops the normal block
 - Bypass permission (`autosmelt.bypass`) for players who want normal drops
 - Short action bar message when an item is smelted (`notify-player`, on by default)
+- Disable specific worlds with the `disabled-worlds` list
 - `/autosmelt reload` command to apply config changes without restarting
 - No dependencies beyond Paper
 
@@ -29,6 +30,7 @@ A small [Paper](https://papermc.io/) plugin that makes ores drop their smelted r
 
 ```yaml
 enabled: true
+disabled-worlds: []
 bypass-permission: autosmelt.bypass
 notify-player: true
 

@@ -7,6 +7,9 @@
 
 enabled: true
 
+# World names where AutoSmelt does nothing, for example: [world_nether]
+disabled-worlds: []
+
 # Players with this permission keep the normal drops.
 # Set to "" to disable the bypass permission.
 bypass-permission: autosmelt.bypass
