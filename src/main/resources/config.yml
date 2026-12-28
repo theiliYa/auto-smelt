@@ -11,6 +11,9 @@ enabled: true
 # Set to "" to disable the bypass permission.
 bypass-permission: autosmelt.bypass
 
+# Show a short action bar message above the hotbar when something is smelted.
+notify-player: true
+
 smelt:
   IRON_ORE: IRON_INGOT
   DEEPSLATE_IRON_ORE: IRON_INGOT

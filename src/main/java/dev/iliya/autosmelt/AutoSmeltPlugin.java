@@ -1,5 +1,7 @@
 package dev.iliya.autosmelt;
 
+import java.util.Locale;
+
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.GameMode;
@@ -66,6 +68,11 @@ public final class AutoSmeltPlugin extends JavaPlugin implements Listener {
 
         event.setDropItems(false);
         event.getBlock().getWorld().dropItemNaturally(event.getBlock().getLocation(), new ItemStack(result));
+
+        if (getConfig().getBoolean("notify-player", true)) {
+            String itemName = result.name().toLowerCase(Locale.ROOT).replace('_', ' ');
+            player.sendActionBar(Component.text("Smelted " + itemName, NamedTextColor.GOLD));
+        }
     }
 
     private void validateConfig() {
